@@ -1,0 +1,8 @@
+events/*
+!events/.gitkeep
+resultats/*
+!resultats/.gitkeep
+notebooks/.ipynb_checkpoints/
+
+# Données fournies (~380 Mo) : pas sur GitHub
+data/
